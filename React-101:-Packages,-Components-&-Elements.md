@@ -2,7 +2,7 @@ Day 2:
 
 Ik had gister al besloten om verder te gaan met de react documentatie te onderwerpen die ik graag wil aankaarten zijn: props, states en lifecycle na deze onderwerpen wil ik aan mijn eigen project beginnen :)) 
 
-1. Props
+## Props
 
 Bij het gebruiken van components komt een heel handige tool genaamd props. Props zijn eigenlijk variabelen die dynamische data kunnen bevatten. Als een prop bijvoorbeeld veranderd, dan wordt de component geupdated en de prop juist ingevuld. Een voorbeeld van een prop zie je hieronder: 
 
@@ -26,11 +26,11 @@ Wat hierboven gebeurt is het volgende: <br>
 3. Vervolgens wordt het element gerenderd en in de root geplaatst, in de root zal komen te staan: 
 "Hello, Sara" 
 
-2. States
+## States
 
 Dit onderwerp vond ik zelf heel lastig, tijdens het typen begreep ik het ook nog niet zo goed, toch begrijp ik er wel meer van dat hiervoor dus wil ik het wel even aankaarten. 
 
-1. Local state 
+### Local state 
 
 Als je bijvoorbeeld een clock hebt waarin de datum telkens moet veranderen voor die specifieke component dat is het belangrijk dat dit ook gebeurt. Dit kan je bereiken met het gebruik van een state je gebruikt een local state wanneer je methods gaan binden die moeten worden upgedate zoals het verkrijgen van een nieuwe data in een clock. Dit gaat als volgt in zijn werking:
 
@@ -80,7 +80,7 @@ ReactDOM.render(
 
 NOTE: Conclusion: If you are writing a presentational component which doesn't have its own state or needs to access a lifecycle hook,use functional components otherwise use class components / voor de rest doet het beide hetzelfde.  
 
-3. Lifecycle 
+## Lifecycle 
 
 "We want to set up a timer whenever the Clock is rendered to the DOM for the first time. This is called “mounting” in React.
 
