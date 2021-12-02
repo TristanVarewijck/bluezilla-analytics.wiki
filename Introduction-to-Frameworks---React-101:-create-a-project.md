@@ -1,12 +1,10 @@
 Day 1: 
 
-Create React App: 
+## Create React App
 
 Voordat ik ging beginnen met coderen, was ik op de eerste dag vooral van plan om de react documentatie te lezen om de officiele website van react (getting started) [https://reactjs.org/docs/getting-started.html#try-react](https://reactjs.org/docs/getting-started.html#try-react)
 
 Het eerste wat ik ging doen is mijn eerste react app maken dit heb ik gedaan volgens een stappenplan die op de react site staan uitgeschreven. 
-
-1. Create React App
 
 ```jsx
 npx create-react-app my-app
@@ -16,14 +14,14 @@ cd crypto-dashboard
 
 Na het runnen van de eerste command installeerd node alle benodigde files en folders die nodig zijn om react te gebruiken, volgens  zorg ik ervoor dat ik in mijn app zit en heb ik de onnodige spullen uit de src folder verwijderd. 
 
-2. npm run start
+## npm run start
 
 ```jsx 
 npm run start
 ```
 Nu ik in de juiste folder zit (in mijn project folder) kan ik de ```npm run start``` in de terminal runnen zodat er een localhost opent waarin ik mijn project in de browser kan zien / dit wordt mijn developer environment. 
 
-3. What is React? 
+### What is React? 
 
 Na het runnen van de app besloot ik om niet gelijk te coderen maar om toch nog even door te lezen. Hier heb ik voor gekozen, omdat ik gelijk iets las over components hier heb ik wel is wat over gelezen maar nog nooit zelf toegepast. 
 
